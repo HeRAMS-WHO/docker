@@ -37,3 +37,4 @@ RUN echo "${COMMIT_SHA}" > /commit_sha
 #Mount a tmpfs here
 VOLUME /run
 ENTRYPOINT ["/sbin/init.sh"]
+
